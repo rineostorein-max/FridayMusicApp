@@ -1,6 +1,6 @@
 {
-  "versionCode": 1421,
-  "versionName": "14.2.1",
-  "releaseNotes": "Bug fixes and improvements. Tap Home or Search once to return to the top. Search shows one loading animation and the developer badge is blue.",
-  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v14.2.1/Friday-Music.apk?download=1"
+  "versionCode": 1422,
+  "versionName": "14.2.2",
+  "releaseNotes": "Bug fixes and improvements. Update alerts are now in English. The Home bell lets you reopen a pending update. Search returns to and focuses the input, and Android media controls offer Next when another track is available.",
+  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v14.2.2/Friday-Music.apk?download=1"
 }
