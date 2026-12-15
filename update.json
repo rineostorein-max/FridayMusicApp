@@ -1,6 +1,6 @@
 {
-  "versionCode": 1420,
-  "versionName": "14.2.0",
-  "releaseNotes": "Settings simplified and in-app update checks connected to the Friday Music website.",
-  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v14.2.0/Friday-Music.apk?download=1"
+  "versionCode": 1421,
+  "versionName": "14.2.1",
+  "releaseNotes": "Home, Search ടാബുകളിൽ ഒറ്റ ടാപ്പിൽ മുകളിലെത്താം. Search-ൽ ഒരൊറ്റ ലോഡിങ് ആനിമേഷൻ. Home-ലും Settings-ലും നീല ഡെവലപ്പർ ടിക്ക്.",
+  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v14.2.1/Friday-Music.apk?download=1"
 }
