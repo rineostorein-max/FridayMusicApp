@@ -52,9 +52,7 @@ async function bindLatestDownload() {
     const apk = new URL(data.apkUrl);
     if (apk.protocol !== 'https:' || apk.username || apk.password) return;
     button.href = apk.href;
-    if (new URLSearchParams(window.location.search).get('auto_download') === 'true') {
-      window.location.href = data.apkUrl;
-    }
+    // Opening the site never starts an APK download. The visitor must tap Download APK.
   } catch (_) {
     // Leave the verified manual-download link usable if metadata is unavailable.
   }
