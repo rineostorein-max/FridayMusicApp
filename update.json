@@ -1,6 +1,6 @@
 {
-  "versionCode": 1501,
-  "versionName": "15.0.1",
-  "releaseNotes": "Fixes playback switching to the song you tap. The update bell now takes the place of the help icon. Installs over Friday Music 15.0.0 and 14.2.3. Android requires installation confirmation.",
-  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v15.0.1/Friday-Music.apk"
+  "versionCode": 1502,
+  "versionName": "15.0.2",
+  "releaseNotes": "Fixes a playback issue where a newly selected song could finish loading without starting. Retries a temporary audio lookup failure for the selected song. Tap Update to download the APK, then confirm installation in Android.",
+  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v15.0.2/Friday-Music.apk"
 }
