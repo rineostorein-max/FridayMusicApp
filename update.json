@@ -1,6 +1,6 @@
 {
-  "versionCode": 1502,
-  "versionName": "15.0.2",
-  "releaseNotes": "Fixes a playback issue where a newly selected song could finish loading without starting. Retries a temporary audio lookup failure for the selected song. Tap Update to download the APK, then confirm installation in Android.",
-  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v15.0.2/Friday-Music.apk"
+  "versionCode": 1503,
+  "versionName": "15.0.3",
+  "releaseNotes": "Friday Music prepares the first Home songs during startup and remembers a small Home list for the next open. A short timeout keeps the app from waiting on a slow connection.",
+  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v15.0.3/Friday-Music.apk"
 }
