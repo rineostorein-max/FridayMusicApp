@@ -37,7 +37,6 @@ p { color: #b9c3d8; font-size: clamp(14px, 2vw, 17px); margin: 14px 0 32px }
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
 Download APK <span id="download-version">v15.0.1</span></a>
 <p id="download-status" class="compatibility" role="status" hidden></p>
-<p class="compatibility">Upgrades 15.0.0 and 14.2.3 in place. If you still use 14.2.2, keep it to preserve your app data. <a href="https://github.com/rineostorein-max/Friday-Music/releases/download/v14.2.2/Friday-Music.apk?download=1">Download 14.2.2</a>.</p>
 </main>
 <script>
 const button = document.querySelector('.download');
@@ -62,10 +61,10 @@ async function bindLatestDownload() {
     const page = new URL(window.location.href);
     if (page.searchParams.get('auto_download') === 'true') {
       page.searchParams.delete('auto_download');
-      window.history.replaceState(null, '', page.href);
+      try { window.history.replaceState(null, '', page.href); } catch (_) { /* Keep the download working. */ }
       const status = document.querySelector('#download-status');
       status.hidden = false;
-      status.textContent = 'Starting the APK download. Open the downloaded APK and confirm Update in Android. If the download does not start, tap Download APK above.';
+      status.textContent = 'Starting download… Open the APK and confirm Update. If needed, tap Download APK.';
       window.location.assign(apk.href);
     }
   } catch (_) {
