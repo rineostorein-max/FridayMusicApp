@@ -1,6 +1,6 @@
 {
-  "versionCode": 1422,
-  "versionName": "14.2.2",
-  "releaseNotes": "Bug fixes and improvements. Update alerts are now in English. The Home bell lets you reopen a pending update. Search returns to and focuses the input, and Android media controls offer Next when another track is available.",
-  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v14.2.2/Friday-Music.apk?download=1"
+  "versionCode": 1500,
+  "versionName": "15.0.0",
+  "releaseNotes": "Songs open directly in the full-screen player. Previous and Next track controls have been improved. Installs over 14.2.3. If you use 14.2.2, keep that installation to preserve your app data; this APK cannot update it in place.",
+  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v15.0.0/Friday-Music.apk"
 }
