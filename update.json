@@ -1,6 +1,6 @@
 {
-  "versionCode": 1504,
-  "versionName": "15.0.4",
-  "releaseNotes": "Bug fix: Friday Music retries the current song once with a fresh stream when playback fails, without interrupting a newer selection.",
-  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v15.0.4/Friday-Music.apk"
+  "versionCode": 1600,
+  "versionName": "16.0.0",
+  "releaseNotes": "Faster startup, a focused personalized Home feed, and continuous Search with earlier background loading.",
+  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v16.0.0/Friday-Music.apk"
 }
