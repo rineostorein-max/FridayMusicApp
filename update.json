@@ -1,6 +1,6 @@
 {
-  "versionCode": 1601,
-  "versionName": "16.0.1",
-  "releaseNotes": "Fixed Home layout and artist artwork. All songs and Search load more without a fixed cap. Search suggestions are separate from songs, and recommendations learn from plays lasting at least 20 seconds.",
-  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v16.0.1/Friday-Music.apk"
+  "versionCode": 1602,
+  "versionName": "16.0.2",
+  "releaseNotes": "Home carousels now snap fully into place. Track information appears before artwork, which loads at a smaller size and is cached. Search and All songs continue as you scroll. Recommendations now give more weight to recent plays of at least 20 seconds.",
+  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v16.0.2/Friday-Music.apk"
 }
