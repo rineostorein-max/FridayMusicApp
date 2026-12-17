@@ -1,6 +1,6 @@
 {
-  "versionCode": 1600,
-  "versionName": "16.0.0",
-  "releaseNotes": "Faster startup, a focused personalized Home feed, and continuous Search with earlier background loading.",
-  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v16.0.0/Friday-Music.apk"
+  "versionCode": 1601,
+  "versionName": "16.0.1",
+  "releaseNotes": "Fixed Home layout and artist artwork. All songs and Search load more without a fixed cap. Search suggestions are separate from songs, and recommendations learn from plays lasting at least 20 seconds.",
+  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v16.0.1/Friday-Music.apk"
 }
