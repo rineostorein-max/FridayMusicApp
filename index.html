@@ -158,6 +158,58 @@ bindLatestDownload();
   });
 })();
 
+// Keep the desktop strip; show one full screenshot per slide on phones.
+(() => {
+  const strip = document.querySelector('.gallery-strip');
+  if (!strip || strip.children.length < 2) return;
+  const mobileQuery = '(max-width: 640px), (max-width: 960px) and (orientation: landscape) and (pointer: coarse)';
+  const mobile = matchMedia(mobileQuery);
+  const styles = document.createElement('style');
+  styles.textContent = `
+    .gallery-pager { display: none; }
+    @media ${mobileQuery} {
+      main, .gallery { min-width: 0; }
+      .gallery-strip { grid-auto-columns: 100%; gap: 0; margin: 0; padding: 3px 0 6px; min-width: 0; scroll-padding-inline: 0; scrollbar-width: none; }
+      .gallery-strip::-webkit-scrollbar { display: none; }
+      .gallery-shot { min-width: 0; scroll-snap-stop: always; }
+      .gallery-shot:focus-visible { outline-offset: -3px; }
+      .gallery-shot img { width: min(100%, 330px); width: min(100%, 42svh, 330px); margin-inline: auto; object-fit: contain; }
+      .gallery-pager { display: flex; justify-content: center; align-items: center; gap: 18px; margin-top: 8px; }
+      .gallery-pager button { width: 48px; height: 44px; border-radius: 24px; border: 1px solid #ffffff38; background: #ffffff12; color: #fafbff; font: inherit; font-size: 20px; cursor: pointer; }
+      .gallery-pager button:disabled { opacity: .4; cursor: default; }
+      .gallery-pager button:focus-visible { outline: 2px solid #aaceff; outline-offset: 3px; }
+      .gallery-pager output { min-width: 3.5ch; color: #b9c3d8; font-size: 13px; text-align: center; font-variant-numeric: tabular-nums; }
+    }
+  `;
+  document.head.append(styles);
+  const pager = document.createElement('div');
+  pager.className = 'gallery-pager';
+  pager.setAttribute('role', 'group');
+  pager.setAttribute('aria-label', 'Screenshot gallery controls');
+  pager.innerHTML = '<button type="button" aria-label="Previous gallery photo">←</button><output aria-live="polite"></output><button type="button" aria-label="Next gallery photo">→</button>';
+  strip.after(pager);
+  const [previous, count, next] = pager.children;
+  const last = strip.children.length - 1;
+  const current = () => Math.max(0, Math.min(last, Math.round(strip.scrollLeft / (strip.clientWidth || 1))));
+  const sync = () => {
+    if (!mobile.matches) return;
+    const active = current();
+    previous.disabled = active === 0;
+    next.disabled = active === last;
+    const label = (active + 1) + ' / ' + (last + 1);
+    if (count.textContent !== label) count.textContent = label;
+  };
+  const move = step => {
+    const slide = Math.max(0, Math.min(last, current() + step));
+    strip.scrollTo({left: slide * strip.clientWidth, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+  };
+  previous.addEventListener('click', () => move(-1));
+  next.addEventListener('click', () => move(1));
+  strip.addEventListener('scroll', sync, {passive: true});
+  window.addEventListener('resize', sync);
+  sync();
+})();
+
 </script>
 </body>
 </html>
