@@ -1,6 +1,6 @@
 {
-  "versionCode": 1636,
-  "versionName": "16.3.6",
-  "releaseNotes": "Search opens the keyboard only when you tap the field. Lyrics now has playback speed up to 2× and lets you share any selection or all lines.",
-  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v16.3.6/Friday-Music.apk"
+  "versionCode": 1637,
+  "versionName": "16.3.7",
+  "releaseNotes": "The Search keyboard no longer reopens when you return from Now Playing. Added space between the Equalizer header and its first card.",
+  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v16.3.7/Friday-Music.apk"
 }
