@@ -1,6 +1,6 @@
 {
-  "versionCode": 1604,
-  "versionName": "16.0.4",
-  "releaseNotes": "Home now shows up to 50 songs in All Songs. Pull to refresh for a fresh batch. Search still loads more results as you scroll, and song details appear before cover art.",
-  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v16.0.4/Friday-Music.apk"
+  "versionCode": 1620,
+  "versionName": "16.2.0",
+  "releaseNotes": "Search now shows playable song results instead of keyword suggestions. More results load earlier, with a loading indicator when the next page takes longer.",
+  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v16.2.0/Friday-Music.apk"
 }
