@@ -1,6 +1,6 @@
 {
-  "versionCode": 1625,
-  "versionName": "16.2.5",
-  "releaseNotes": "Swipe up on the mini-player to open Now Playing and swipe down from the top to return. Removes Volume Boost while keeping the Equalizer presets.",
-  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v16.2.5/Friday-Music.apk"
+  "versionCode": 1636,
+  "versionName": "16.3.6",
+  "releaseNotes": "Search opens the keyboard only when you tap the field. Lyrics now has playback speed up to 2× and lets you share any selection or all lines.",
+  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v16.3.6/Friday-Music.apk"
 }
