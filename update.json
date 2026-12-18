@@ -1,6 +1,6 @@
 {
-  "versionCode": 1621,
-  "versionName": "16.2.1",
-  "releaseNotes": "Home prepares song and album details before opening, refreshes recommendations together, and rotates picks on reopening. All songs loads more as you scroll. Search is unchanged.",
-  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v16.2.1/Friday-Music.apk"
+  "versionCode": 1622,
+  "versionName": "16.2.2",
+  "releaseNotes": "Search shows YouTube Music song results in their original order without extra language or genre filters. Non-music videos are excluded. Home is unchanged.",
+  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v16.2.2/Friday-Music.apk"
 }
