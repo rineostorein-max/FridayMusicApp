@@ -1,6 +1,6 @@
 {
-  "versionCode": 1623,
-  "versionName": "16.2.3",
-  "releaseNotes": "Home now prepares songs, albums, and artists during startup. The large splash logo stays consistent, and All Songs loads more as you scroll. Search is unchanged.",
-  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v16.2.3/Friday-Music.apk"
+  "versionCode": 1624,
+  "versionName": "16.2.4",
+  "releaseNotes": "Added optional Volume Boost and new Equalizer presets with a Reset to defaults. Reduced avoidable delays when switching songs. Home and Search are unchanged.",
+  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v16.2.4/Friday-Music.apk"
 }
