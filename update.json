@@ -1,6 +1,6 @@
 {
-  "versionCode": 1624,
-  "versionName": "16.2.4",
-  "releaseNotes": "Added optional Volume Boost and new Equalizer presets with a Reset to defaults. Reduced avoidable delays when switching songs. Home and Search are unchanged.",
-  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v16.2.4/Friday-Music.apk"
+  "versionCode": 1625,
+  "versionName": "16.2.5",
+  "releaseNotes": "Swipe up on the mini-player to open Now Playing and swipe down from the top to return. Removes Volume Boost while keeping the Equalizer presets.",
+  "apkUrl": "https://github.com/rineostorein-max/Friday-Music/releases/download/v16.2.5/Friday-Music.apk"
 }
